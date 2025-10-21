@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+requests
+openai
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+requests
