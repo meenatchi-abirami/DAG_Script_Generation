@@ -4,10 +4,6 @@ from services.agent import get_agent
 from services.validator import validate_code
 
 
-@api_bp.route('/healthz', methods=['GET'])
-def healthz():
-    return jsonify({'status': 'ok'})
-
 
 @api_bp.route('/examples', methods=['GET'])
 def examples():
